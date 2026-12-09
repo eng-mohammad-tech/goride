@@ -93,6 +93,10 @@
   box-shadow: 0 4px 14px rgba(36, 36, 36, .035);
 }
 
+.ride-page-main .vehicle-art {
+  width: 170px;
+}
+
 .ride-page-main .vehicle-card:hover {
   border-color: var(--green);
   box-shadow: 0 8px 22px rgba(43, 43, 43, .09);
@@ -166,6 +170,8 @@
   }
 
   .ride-page-main .vehicle-art {
+    width: min(100%, 280px);
+    height: 145px;
     justify-self: center;
   }
 

@@ -94,7 +94,7 @@ p { margin-bottom:0; }
 .ride-heading p,.ride-note { color:var(--muted); }
 .ride-note { padding:12px 14px; border-radius:10px; background:var(--canvas); font-size:.85rem; }
 .vehicle-radio { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); clip-path:inset(50%); white-space:nowrap; }
-.vehicle-card { min-width:0; min-height:212px; display:grid; grid-template-columns:138px minmax(0,1fr); align-items:center; gap:18px; padding:20px; border:1.5px solid var(--line); border-radius:17px; background:#ffffff; cursor:pointer; }
+.vehicle-card { min-width:0; min-height:212px; display:grid; grid-template-columns:170px minmax(0,1fr); align-items:center; gap:18px; padding:20px; border:1.5px solid var(--line); border-radius:17px; background:#ffffff; cursor:pointer; }
 .vehicle-card:hover { border-color:#bababa; }
 .vehicle-radio:checked + .vehicle-card { border-color:var(--green-dark); background:#fafafa; box-shadow:0 0 0 3px rgba(105, 105, 105,.1); }
 .vehicle-radio:focus-visible + .vehicle-card { outline:3px solid #696969; outline-offset:3px; }
@@ -106,22 +106,8 @@ p { margin-bottom:0; }
 .vehicle-action { justify-self:start; margin-top:3px; padding:6px 10px; border-radius:8px; color:#373737; background:#f0f0f0; font-size:.78rem; font-weight:700; }
 .vehicle-radio:checked + .vehicle-card .vehicle-action { color:#ffffff; background:var(--green); }
 .vehicle-radio:checked + .vehicle-card .vehicle-action::after { content:" ✓"; }
-/* Black and white vehicle illustrations are drawn with HTML elements and CSS. */
-.vehicle-art { position:relative; width:138px; height:112px; border-radius:14px; background:linear-gradient(#f5f5f5,#ffffff); }
-.car-body { position:absolute; left:9px; bottom:26px; width:120px; height:35px; border:2px solid #252525; border-radius:30px 38px 11px 10px; background:#292929; }
-.car-cabin { position:absolute; left:35px; bottom:54px; width:66px; height:33px; border:2px solid #252525; border-radius:27px 31px 2px 2px; background:#ffffff; clip-path:polygon(18% 0,76% 0,100% 100%,0 100%); }
-.car-cabin::after { position:absolute; top:2px; left:49%; width:2px; height:26px; background:#292929; content:""; }
-.car-wheel { position:absolute; bottom:17px; width:24px; height:24px; border:5px solid #282828; border-radius:50%; background:#e0e0e0; box-shadow:inset 0 0 0 2px #ffffff; }
-.car-wheel--front { right:23px; }
-.car-wheel--rear { left:25px; }
-.car-lamp { position:absolute; right:8px; bottom:43px; width:7px; height:8px; border-radius:0 5px 5px 0; background:#f0f0f0; }
-.vehicle-art--comfort .car-body { height:40px; border-radius:22px 26px 11px 10px; }
-.vehicle-art--comfort .car-cabin { left:30px; width:73px; height:38px; }
-.vehicle-art--premium .car-body { left:5px; width:128px; border-radius:35px 40px 10px 10px; }
-.vehicle-art--premium .car-cabin { left:31px; width:77px; }
-.vehicle-art--family .car-body { height:47px; border-radius:23px 25px 10px 10px; }
-.vehicle-art--family .car-cabin { left:26px; bottom:60px; width:84px; height:34px; border-radius:18px 22px 1px 1px; }
-.vehicle-art--family .car-wheel { bottom:17px; }
+.vehicle-art { width:170px; height:120px; display:grid; place-items:center; overflow:hidden; background:transparent; }
+.vehicle-art img { display:block; width:100%; height:100%; object-fit:contain; }
 .booking-summary { display:grid; grid-template-columns:1.3fr 1fr 1fr auto; align-items:center; gap:14px; padding:18px; border-radius:14px; background:var(--canvas); }
 .booking-summary h3 { margin:0; font-size:1.08rem; }
 .summary-item { display:grid; gap:2px; }
