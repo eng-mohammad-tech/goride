@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no,email=no">
+  <meta name="description" content="Choose a GoRide vehicle and send your ride request.">
+  <title>Choose your ride | GoRide</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="rides.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="GoRide home"><img class="logo-img" src="logo.png" alt=""><span class="logo-text">GoRide</span></a>
+      <details class="mobile-navigation">
+        <summary class="menu-toggle"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>Menu</summary>
+        <div class="mobile-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Home</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-actions"><a class="btn btn-dark" href="index.html#pickup">Plan another ride</a></div>
+        </div>
+      </details>
+      <div class="desktop-navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions"><a class="btn btn-dark" href="index.html#pickup">Plan another ride</a></div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="ride-page-main" id="main-content">
+    <div class="ride-page-container">
+      <div class="ride-page-header">
+           <h1 class="ride-page-title">Find the ride that fits.</h1>
+        <p class="ride-page-intro">Choose the right vehicle for your trip and send your details to GoRide.</p>
+        <div class="route-transfer-note" aria-live="polite"><span class="route-transfer-label">Your trip</span><span class="route-transfer-value" id="route-summary">Add your pickup and destination to get started.</span></div>
+      </div>
+
+      <section class="ride-selection" id="ride-selection" aria-labelledby="ride-title">
+        <div class="ride-heading">
+          <p class="eyebrow">Ride options</p>
+          <h2 id="ride-title">Choose your vehicle</h2>
+          <p>Select a vehicle to review your ride request.</p>
+        </div>
+
+        <input class="vehicle-radio" type="radio" name="vehicle" id="economy" value="GoRide Economy">
+        <label class="vehicle-card" for="economy">
+          <span class="vehicle-art vehicle-art--economy" aria-hidden="true"><span class="car-body"></span><span class="car-cabin"></span><span class="car-wheel car-wheel--front"></span><span class="car-wheel car-wheel--rear"></span><span class="car-lamp"></span></span>
+          <span class="vehicle-info"><span class="vehicle-name">GoRide Economy</span><span class="vehicle-description">A practical choice for everyday trips.</span><span class="vehicle-capacity">Up to 4 passengers</span><span class="vehicle-fare">fare · AFN 250</span><span class="vehicle-action">Select vehicle</span></span>
+        </label>
+
+        <input class="vehicle-radio" type="radio" name="vehicle" id="comfort" value="GoRide Comfort">
+        <label class="vehicle-card" for="comfort">
+          <span class="vehicle-art vehicle-art--comfort" aria-hidden="true"><span class="car-body"></span><span class="car-cabin"></span><span class="car-wheel car-wheel--front"></span><span class="car-wheel car-wheel--rear"></span><span class="car-lamp"></span></span>
+          <span class="vehicle-info"><span class="vehicle-name">GoRide Comfort</span><span class="vehicle-description">Extra room for a relaxed city journey.</span><span class="vehicle-capacity">Up to 4 passengers</span><span class="vehicle-fare">fare · AFN 380</span><span class="vehicle-action">Select vehicle</span></span>
+        </label>
+
+        <input class="vehicle-radio" type="radio" name="vehicle" id="premium" value="GoRide Premium">
+        <label class="vehicle-card" for="premium">
+          <span class="vehicle-art vehicle-art--premium" aria-hidden="true"><span class="car-body"></span><span class="car-cabin"></span><span class="car-wheel car-wheel--front"></span><span class="car-wheel car-wheel--rear"></span><span class="car-lamp"></span></span>
+          <span class="vehicle-info"><span class="vehicle-name">GoRide Premium</span><span class="vehicle-description">A refined sedan for a special outing.</span><span class="vehicle-capacity">Up to 4 passengers</span><span class="vehicle-fare">fare · AFN 600</span><span class="vehicle-action">Select vehicle</span></span>
+        </label>
+
+        <input class="vehicle-radio" type="radio" name="vehicle" id="family" value="GoRide Family">
+        <label class="vehicle-card" for="family">
+          <span class="vehicle-art vehicle-art--family" aria-hidden="true"><span class="car-body"></span><span class="car-cabin"></span><span class="car-wheel car-wheel--front"></span><span class="car-wheel car-wheel--rear"></span><span class="car-lamp"></span></span>
+          <span class="vehicle-info"><span class="vehicle-name">GoRide Family</span><span class="vehicle-description">More seating for family and group travel.</span><span class="vehicle-capacity">Up to 8 passengers</span><span class="vehicle-fare">fare · AFN 500</span><span class="vehicle-action">Select vehicle</span></span>
+        </label>
+
+        <aside class="booking-summary" aria-label="Selected ride summary" aria-live="polite">
+          <h2>Your selection</h2>
+          <div class="summary-item"><span class="summary-label">Vehicle</span><span class="summary-value"><span class="default-value">Choose a vehicle</span><span class="economy-value">GoRide Economy</span><span class="comfort-value">GoRide Comfort</span><span class="premium-value">GoRide Premium</span><span class="family-value">GoRide Family</span></span></div>
+          <div class="summary-item"><span class="summary-label">fare</span><span class="summary-value"><span class="default-value">—</span><span class="economy-value">AFN 250</span><span class="comfort-value">AFN 380</span><span class="premium-value">AFN 600</span><span class="family-value">AFN 500</span></span></div>
+          <a class="btn btn-dark confirmation-link" href="#booking-confirmation" aria-controls="booking-confirmation">Confirm ride</a>
+        </aside>
+
+        <p class="ride-note">Fares are indicative. GoRide will confirm the final fare and driver availability when you contact us.</p>
+
+        <section class="booking-modal" id="booking-confirmation" role="dialog" aria-modal="true" aria-labelledby="confirmation-title" tabindex="-1">
+          <div class="modal-card">
+            <span class="success-mark" aria-hidden="true">✓</span>
+            <p class="eyebrow">Booking confirmed</p>
+            <h2 id="confirmation-title">Your ride is confirmed</h2>
+            <p>Your driver is on the way, Please be patient.</p>
+            <div class="modal-actions"><a class="btn btn-dark" href="index.html">Back to home</a></div>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand"><a class="logo" href="index.html"><img class="logo-img" src="logo.png" alt=""><span class="logo-text">GoRide</span></a><p>Clear choices for journeys around Kabul and Parwan.</p></div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h2 class="footer-heading">Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact"><h2 class="footer-heading">Get in touch</h2><span>mohammadmurady005@gmail.com</span><span>(+93) 773 557 907</span></div>
+    </div>
+    <p class="footer-copy">© 2026 GoRide. All rights reserved.</p>
+  </footer>
+  <script src="rides.js" defer></script>
+</body>
+</html>

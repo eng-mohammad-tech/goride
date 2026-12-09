@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no,email=no">
+  <meta name="description" content="Plan a GoRide journey around Kabul and Parwan. Enter a route to compare vehicle choices.">
+  <title>GoRide | Plan your journey</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="GoRide home">
+        <img class="logo-img" src="logo.png" alt="">
+        <span class="logo-text">GoRide</span>
+      </a>
+      <details class="mobile-navigation">
+        <summary class="menu-toggle"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>Menu</summary>
+        <div class="mobile-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <div class="nav-actions"><a class="btn btn-dark" href="#pickup">Plan a ride</a></div>
+        </div>
+      </details>
+      <div class="desktop-navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions"><a class="btn btn-dark" href="#pickup">Plan a ride</a></div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <form class="booking-flow home-flow" action="rides.html" method="get" autocomplete="off">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner container">
+          <div class="hero-copy">
+            <p class="eyebrow">A clearer way to plan a ride</p>
+            <h1 class="hero-title" id="hero-title">Your journey, your way.</h1>
+            <p class="hero-text">Start with your route. Choose the vehicle that fits on the next page.</p>
+          </div>
+          <div class="home-route-panel">
+            <h2 class="route-heading">Where are you headed?</h2>
+            <label class="route-label route-label--pickup" for="pickup"><span class="location-marker" aria-hidden="true"></span>Pickup location</label>
+            <input class="route-input" id="pickup" name="pickup" type="text" list="afghan-locations" placeholder="Choose or type a pickup" required pattern=".*\S.*" aria-describedby="route-hint">
+            <label class="route-label route-label--destination" for="destination"><span class="location-marker" aria-hidden="true"></span>Destination</label>
+            <input class="route-input" id="destination" name="destination" type="text" list="afghan-locations" placeholder="Choose or type a destination" required pattern=".*\S.*" aria-describedby="route-hint">
+            <button class="btn btn-accent route-next" type="submit">Next: choose a vehicle <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </section>
+
+      <datalist id="afghan-locations">
+        <option value="Kabul University"></option>
+        <option value="Hamid Karzai International Airport"></option>
+        <option value="Shahr-e-Naw"></option>
+        <option value="Karte Seh"></option>
+        <option value="Karte Char"></option>
+        <option value="Wazir Akbar Khan"></option>
+        <option value="Pul-e-Surkh"></option>
+        <option value="Darul Aman Palace"></option>
+        <option value="Kabul City Center"></option>
+        <option value="Bagh-e-Babur"></option>
+        <option value="Polytechnic University"></option>
+        <option value="Shahre Naw Shopping Center"></option>
+        <option value="Charikar"></option>
+        <option value="Jabal Saraj"></option>
+        <option value="Bagram"></option>
+        <option value="Salang"></option>
+        <option value="Gulbahar"></option>
+        <option value="Shinwari"></option>
+        <option value="Panjshir Valley"></option>
+        <option value="Bazarak, Panjshir"></option>
+        <option value="Rukha, Panjshir"></option>
+        <option value="Anaba, Panjshir"></option>
+        <option value="Dara, Panjshir"></option>
+        <option value="Khenj, Panjshir"></option>
+        <option value="Shutul, Panjshir"></option>
+        <option value="Paryan, Panjshir"></option>
+        <option value="Abshar, Panjshir"></option>
+      </datalist>
+      <div class="hero-map">
+        <img src="map.png" alt="Illustrated city map showing streets and a route" fetchpriority="high">
+      </div>
+    </form>
+
+    <section class="home-instructions" aria-labelledby="instructions-title">
+      <div class="container">
+        <header class="instructions-header">
+          <p class="eyebrow">GoRide</p>
+          <h2 class="section-title" id="instructions-title">How to request a ride</h2>
+          <p class="section-intro">A few clear steps take you from choosing a route to confirming your trip.</p>
+        </header>
+        <div class="instruction-grid">
+          <article class="instruction-card">
+            <div class="instruction-art" aria-hidden="true">
+              <svg class="art-illustration" viewBox="0 0 240 150" focusable="false">
+                <path class="map-road" d="M15 118 63 82l33 13 47-51 35 19 48-35M21 31l42 27-4 24m91 65 19-44 47-10" />
+                <path class="map-route" d="m59 82 37 13 47-51 35 19" />
+                <circle class="map-point" cx="59" cy="82" r="7" />
+                <circle class="map-point map-point--end" cx="178" cy="63" r="8" />
+              </svg>
+              <span class="instruction-badge">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>
+              </span>
+            </div>
+            <h3>Enter your route</h3>
+            <p>Choose a pickup and destination from suggestions, or type your own locations.</p>
+          </article>
+          <article class="instruction-card">
+            <div class="instruction-art" aria-hidden="true">
+              <svg class="art-illustration car-illustration" viewBox="0 0 240 150" focusable="false">
+                <path d="M37 94h166l-9-34a17 17 0 0 0-15-12H82a22 22 0 0 0-18 10L47 77h-8a12 12 0 0 0-12 12v17h13" />
+                <path d="M201 94v12h-17M57 106h126M71 49 60 78h128l-9-30M27 89h23" />
+                <circle cx="64" cy="105" r="14"/><circle cx="177" cy="105" r="14"/>
+                <path class="car-highlight" d="M71 74 83 53h36v25m9-25h38l8 25" />
+              </svg>
+              <span class="instruction-badge">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M3 13.5h18l-1.4-5.2a2.5 2.5 0 0 0-2.4-1.8H7.1a3 3 0 0 0-2.5 1.4L3 10.2v3.3Zm2 0v3h2m10-3v3h2M7 16.5h10"/><circle cx="7.5" cy="13.5" r=".8"/><circle cx="16.5" cy="13.5" r=".8"/></svg>
+              </span>
+            </div>
+            <h3>Choose your ride</h3>
+            <p>Compare vehicle sizes and indicative fares, then select the option that suits your trip.</p>
+          </article>
+          <article class="instruction-card">
+            <div class="instruction-art" aria-hidden="true">
+              <svg class="art-illustration" viewBox="0 0 240 150" focusable="false">
+                <path d="M120 22 177 44v37c0 34-23 53-57 68-34-15-57-34-57-68V44l57-22Z" />
+                <path class="check-highlight" d="m91 79 19 19 40-43" />
+              </svg>
+              <span class="instruction-badge instruction-badge--green">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              </span>
+            </div>
+            <h3>Confirm with GoRide</h3>
+            <p>Review your selection, then contact GoRide to confirm the final fare and driver availability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ride-cta" aria-labelledby="ride-cta-title">
+      <div class="container ride-cta-inner">
+        <div class="ride-cta-copy">
+          <p class="eyebrow">GoRide is ready when you are</p>
+          <h2 id="ride-cta-title">Planning your next trip?</h2>
+          <p>From quick Kabul rides to longer journeys across the region, start with your route and find a vehicle that fits.</p>
+          <a class="ride-cta-button" href="#pickup" aria-label="Plan a ride">
+            <svg class="ride-cta-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.3"/></svg>
+            <span>Plan a ride</span>
+            <svg class="ride-cta-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </div>
+        <div class="ride-cta-photo" aria-hidden="true"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand"><a class="logo" href="index.html"><img class="logo-img" src="logo.png" alt=""><span class="logo-text">GoRide</span></a><p>Clear choices for journeys around the region</p></div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <h2 class="footer-heading">Explore</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-contact"><h2 class="footer-heading">Get in touch</h2><span>mohammadmurady005@gmail.com</span><span>(+93) 773 557 907</span></div>
+    </div>
+    <p class="footer-copy">© 2026 GoRide. All rights reserved.</p>
+  </footer>
+</body>
+</html>
