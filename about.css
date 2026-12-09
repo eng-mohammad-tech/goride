@@ -36,7 +36,6 @@
 .about-visual-mark,.mission-card,.value-card,.team-card { border-color: #292929; color: #eee; background: #090909; }
 .mission-card--dark { color: #eee; background: #171717; }
 .mission-card--dark p { color: #bdbdbd; }
-.values-section { background: #000; }
 .profile-placeholder { background: linear-gradient(140deg,#151515,#080808); }
 .profile-initials { border-color: rgba(255,255,255,.16); color: #000; background: #fff; }
 .profile-role { color: #fff; }
